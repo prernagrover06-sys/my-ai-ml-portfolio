@@ -1,43 +1,29 @@
+# Prerna Grover | Content Writer
 
-Prerna Grover | AI & ML Portfolio
+Welcome to my writing portfolio!
 
-Welcome to my GitHub portfolio!
+I am a fresher content writer interested in creating clear, engaging and informative content.
 
-I am a B.Tech Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning.
+## My Skills
+- Blog and Article Writing
+- Content Research
+- Proofreading and Editing
+- Hindi to English Translation
+- English to Hindi Translation
+- Punjabi Content Writing
 
-Technical Skills
-
-- Python
-- NumPy
-- Artificial Intelligence
-- Machine Learning
-- HTML
-- CSS
-- JavaScript
-- Flask
-
-Projects
-
-1. AI Document Summarizer
-
-A web-based application designed to summarize uploaded documents using Artificial Intelligence.
-
-Technologies: Python, Flask, Google Gemini API, PyPDF2.
-
-Areas of Interest
-
-- Artificial Intelligence
-- Machine Learning
-- Python Development
-- Generative AI
-- Software Development
-
-Languages
-
+## Languages
 - English
 - Hindi
 - Punjabi
 
-Career Goal
+## Writing Portfolio
+View my writing samples and portfolio:
 
-To gain practical experience, develop real-world projects and build a career in Artificial Intelligence and Software Development.
+[Open My Portfolio](https://drive.google.com/drive/folders/15x785Cf9MNA3peHbtfoREfvF0uRX130_)
+
+## About Me
+I am a B.Tech CSE (AI & ML) student who enjoys researching topics and explaining ideas through simple and engaging writing.
+
+## Contact
+Email: prernagrover06@gmail.com
